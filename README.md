@@ -48,3 +48,8 @@ For every problem, I aim to:
 To strengthen my problem-solving abilities, develop strong DSA fundamentals, and prepare for Software Engineering placements.
 
 *One problem at a time. One concept at a time.*
+
+## Coding Profiles
+
+- LeetCode: [safah_06](https://leetcode.com/u/safah_06/)
+- GitHub: [safah3006](https://github.com/safah3006)
