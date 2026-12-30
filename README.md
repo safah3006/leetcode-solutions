@@ -38,8 +38,8 @@ For every problem, I aim to:
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 0 |
-| Easy | 0 |
+| Problems Solved | 1 |
+| Easy | 1 |
 | Medium | 0 |
 | Hard | 0 |
 
